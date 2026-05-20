@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect with Sorsogon Tourism – Inquiries</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-light">
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark py-2">
+      <div class="container-fluid px-4 max-width-container">
+        <a href="index.html" class="site-logo d-flex flex-column text-decoration-none">
+          <span class="logo-main">Sorsogon</span>
+          <span class="logo-sub">Province of the Philippines</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+          <ul class="navbar-nav nav-links gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="about.html" id="aboutDropdown" data-bs-toggle="dropdown">About</a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="about.html">Province Profile</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="tourism.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5 max-width-container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <span class="section-label d-block text-uppercase fw-bold mb-2">Planning Desk</span>
+        <h2 class="fw-bold text-earth-dark mb-4">Get in Touch</h2>
+        <p class="text-muted mb-4">Have questions regarding logistics, seasonal openings, or municipal permits for backcountry trekking? Send us your travel specifics, and our local tourism officers will verify the details for you.</p>
+        
+        <div class="d-flex align-items-start gap-3 mb-3 bg-white p-3 rounded shadow-sm">
+          <div class="fs-3 text-info">📍</div>
+          <div>
+            <strong class="d-block text-dark small text-uppercase">Tourism Operations Command</strong>
+            <span class="small text-muted">Rizal Street, Sorsogon City, Bicol, Philippines</span>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-start gap-3 mb-3 bg-white p-3 rounded shadow-sm">
+          <div class="fs-3 text-info">✉️</div>
+          <div>
+            <strong class="d-block text-dark small text-uppercase">Electronic Support Hub</strong>
+            <span class="small text-muted">info@sorsogontourism.gov.ph</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card border-0 shadow-sm p-4 p-md-5 bg-white">
+          <h4 class="fw-bold text-earth-dark mb-4">Travel Inquiry & Booking Form</h4>
+          
+          <form id="inquiryForm" novalidate>
+            <div class="row g-3">
+              <div class="col-12">
+                <label class="form-label small fw-bold">Full Name</label>
+                <input type="text" class="form-control" id="formFullName" placeholder="Juan Dela Cruz" required />
+                <div class="invalid-feedback">Full name is explicitly required to log routing desk files.</div>
+              </div>
+              
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Email Address</label>
+                <input type="email" class="form-control" id="formEmail" placeholder="juan@example.com" required />
+                <div class="invalid-feedback">Please enter a valid electronic mailing address formatting setup.</div>
+              </div>
+              
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Contact Number</label>
+                <input type="text" class="form-control" id="formContact" placeholder="09171234567" required />
+                <div class="invalid-feedback">Contact entry field must contain numbers only.</div>
+              </div>
+
+              <div class="col-md-12">
+                <label class="form-label small fw-bold">Target Target Destination Choice</label>
+                <select class="form-select" id="formDestination" required>
+                  <option value="">-- Choose target spot location --</option>
+                  <option value="Donsol">Donsol Whale Shark Sanctuary</option>
+                  <option value="Bulusan Lake">Bulusan Volcanic Crater Lake</option>
+                  <option value="Subic Beach">Subic Pink Sand Beach Matnog</option>
+                  <option value="Paguriran">Paguriran Island Lagoon</option>
+                  <option value="Barcelona">Barcelona Historical Colonial Church</option>
+                </select>
+                <div class="invalid-feedback">Please select a destination from our matrix registry.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Expected Travel Date</label>
+                <input type="date" class="form-control" id="formTravelDate" required />
+                <div class="invalid-feedback">Travel date target timeline field must not be blank.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label small fw-bold">Number of Visitors</label>
+                <input type="number" class="form-control" id="formVisitors" min="1" value="1" required />
+                <div class="invalid-feedback">Visitor registry scale metrics must be at least 1.</div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label small fw-bold">Personalized Message</label>
+                <textarea class="form-control" id="formMessage" rows="4" placeholder="Detail any specific accommodation layout requests..." required></textarea>
+                <div class="invalid-feedback">Message context is required to route information correctly.</div>
+              </div>
+
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-primary-custom w-100 py-3 text-uppercase fw-bold">Submit Strategic Inquiry</button>
+              </div>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer pt-5 text-white-50">
+    <div class="container pt-3 max-width-container">
+      <div class="row g-4 mb-5">
+        
+        <div class="col-xl-3 col-lg-12 footer-brand">
+          <a href="index.html" class="site-logo d-flex flex-column text-decoration-none mb-3">
+            <span class="logo-main text-white">Sorsogon</span>
+            <span class="logo-sub text-gold-light">Province of the Philippines</span>
+          </a>
+          <p class="small text-white-50">The southernmost province of Luzon, blessed with natural wonders, rich heritage, and warm, welcoming people.</p>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-6 footer-col">
+          <h5 class="text-uppercase text-gold-light tracking-wider fw-bold mb-3 small">Ecology & Nature</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="beaches.html" class="text-white-50 text-decoration-none">Beaches</a></li>
+            <li><a href="whale-sharks.html" class="text-white-50 text-decoration-none">Whale Sharks</a></li>
+            <li><a href="mountains.html" class="text-white-50 text-decoration-none">Mountains</a></li>
+            <li><a href="lakes.html" class="text-white-50 text-decoration-none">Lakes</a></li>
+            <li><a href="wildlife.html" class="text-white-50 text-decoration-none">Wildlife Systems</a></li>
+          </ul>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-6 footer-col">
+          <h5 class="text-uppercase text-gold-light tracking-wider fw-bold mb-3 small">Culture & Heritage</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="history.html" class="text-white-50 text-decoration-none">History</a></li>
+            <li><a href="geography.html" class="text-white-50 text-decoration-none">Geography</a></li>
+            <li><a href="culture.html" class="text-white-50 text-decoration-none">Culture</a></li>
+            <li><a href="festivals.html" class="text-white-50 text-decoration-none">Festivals</a></li>
+            <li><a href="cuisine.html" class="text-white-50 text-decoration-none">Local Cuisine</a></li>
+          </ul>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-6 footer-col">
+          <h5 class="text-uppercase text-gold-light tracking-wider fw-bold mb-3 small">Travel Hub</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="tourism.html" class="text-white-50 text-decoration-none">Tourism Hub</a></li>
+            <li><a href="activities.html" class="text-white-50 text-decoration-none">Activities</a></li>
+            <li><a href="churches.html" class="text-white-50 text-decoration-none">Churches</a></li>
+            <li><a href="hotels.html" class="text-white-50 text-decoration-none">Hotels Map</a></li>
+            <li><a href="souvenirs.html" class="text-white-50 text-decoration-none">Souvenirs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-xl-3 col-md-3 col-6 footer-col">
+          <h5 class="text-uppercase text-gold-light tracking-wider fw-bold mb-3 small">Infrastructure</h5>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="transportation.html" class="text-white-50 text-decoration-none">Transportation</a></li>
+            <li><a href="economy.html" class="text-white-50 text-decoration-none">Economy & Trade</a></li>
+            <li><a href="education.html" class="text-white-50 text-decoration-none">Education</a></li>
+            <li><a href="government.html" class="text-white-50 text-decoration-none">Local Government</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none">Contact Desk</a></li>
+          </ul>
+        </div>
+
+      </div>
+      
+      <div class="footer-bottom py-3 border-top border-secondary d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+        <span>© 2026 Sorsogon Province.</span>
+        <span>Bicol Region, Philippines</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
